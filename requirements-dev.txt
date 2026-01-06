@@ -5,7 +5,7 @@ yapf==0.32.0
 pylint==2.14.5
 # formatting the node_providers code from upstream ray-project/ray project
 # match the version with .pre-commit-config.yaml
-black==22.10.0
+black==24.3.0
 # https://github.com/edaniszewski/pylint-quotes
 # match the version with .pre-commit-config.yaml
 pylint-quotes==0.2.3
@@ -40,7 +40,7 @@ pytest-asyncio
 memory_profiler==0.61.0
 
 # For testing SkyServe
-aiohttp==3.9.3
+aiohttp==3.13.3
 
 # For mocking AWS
 moto==5.1.2
@@ -65,7 +65,7 @@ webdriver-manager==4.0.2
 grpcio-tools==1.63.0
 grpcio==1.63.0
 # The oldest version of protobuf that grpcio 1.63.0 supports.
-protobuf==5.26.1
+protobuf==5.29.5
 
 # Pin to avoid a runtime break between pydantic>=2.12 (which requires
 # pydantic-core 2.41.x) and typing_extensions 4.13.x. In 2.41.x,
